@@ -1,5 +1,5 @@
 const expect = require('chai').expect;
-const { HashTable } = require('../HashTable');
+const { HashTable } = require('../hash-table.js');
 
 describe('hash table', ()=>{
     it('should initialize with a given table size', ()=>{
